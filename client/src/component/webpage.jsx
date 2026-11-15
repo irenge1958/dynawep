@@ -7,7 +7,8 @@ import { FaDownload } from "react-icons/fa"
 import axios from 'axios';
 import CircularProgress from '@mui/material/CircularProgress';
 import Box from '@mui/material/Box';
-
+import { FaPrint } from "react-icons/fa";
+import domtoimage from 'dom-to-image-more';
 const UploadPage = ({modifications,setModifications,loading, setLoading}) => {
   const iframeRef = useRef(null);
   const valeur=useRef();
@@ -41,6 +42,7 @@ const [showModificationPanel, setShowModificationPanel] = useState(false);
       // Preserve folder structure
       formData.append("files", files[i], files[i].webkitRelativePath);
     }
+
   console.log(formData)
   setLoading(true);
     try {
@@ -788,6 +790,11 @@ const handleExport = async () => {
   // Then download zip
   window.location.href = "http://localhost:5000/export-folder";
 }; 
+
+
+
+
+
 return (
   <div style={{ width: '100%', height: '100vh', overflow: 'auto', position: 'relative' }}>
    {loading && <Box
@@ -847,9 +854,9 @@ return (
       <div className="dynawep-toolbarx">
         <div className="toolbar-content">
         <label  style={{ cursor: "pointer" }}>
-      <div className="upload-buttonx" onClick={handleExport}>Export <FaDownload  /></div>
+      <div className="upload-buttonx" style={{display:'flex'}} onClick={handleExport}>Export <FaDownload style={{fontStyle:'50px'}}  /></div>
     </label>
-          
+  
         </div>
       </div>
     )}

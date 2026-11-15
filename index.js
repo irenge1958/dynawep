@@ -35,7 +35,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 // 2. Servir le build React
 app.use(express.static(path.join(__dirname, 'client', 'build')));
 
-// 3. Route NLP (GeminiService)
+// 3. Route NLP (deepseekServices)
 app.use('/nlp', nlpRoutes);
 
 // ---------------- Routes ----------------

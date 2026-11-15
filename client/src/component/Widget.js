@@ -384,12 +384,79 @@ console.log(arr[x].style)
   };
 
     return (
-    <div className="widget-container dark-theme">
-      <h2 className="widget-title">Widget</h2>
+    <div className="widget-container dark-theme" 
+    style={{
+      background: "#181818",
+      border: "1px solid #2A2A2A",
+      borderRadius: "12px",
+      padding: "14px",
+      boxShadow: "0 8px 24px rgba(0,0,0,.35)"
+    }}>
+      <h2 className="widget-title"
+      style={{
+        color: "#F3F4F6",
+        fontSize: "18px",
+        fontWeight: 700,
+        marginBottom: "16px",
+        borderBottom: "1px solid #303030",
+        paddingBottom: "10px",
+        letterSpacing: ".5px"
+      }}>Widget</h2>
       {[...modifications].reverse().map((x1,i)=>{
         const reversedIndex = modifications.length - 1 - i;
         const borderStyle = x1.type === "first" ? { border: '2px solid red', padding: '4px', borderRadius: '4px',cursor: 'pointer'  } : {cursor: 'pointer' };
-        return(<>{styled(x1)==='grid-template-columns'||styled(x1)==='filter'||styled(x1).includes('transition')||styled(x1)==='box-shadow'?'':<div style={!(x1.suppressed == undefined || x1.suppressed === null)?{flexDirection:'column',color:'gray'}:{flexDirection:'column',color:'white'}}><div style={{display:"flex",alignItems: "center"}}><CodeIcon/><p style={!(x1.suppressed == undefined || x1.suppressed === null)?{flexDirection:'column',color:'gray'}:{color:"#4F46E5",}}>{x1.style}</p><CodeOffIcon/></div> <div style={!(x1.suppressed == undefined || x1.suppressed === null)?{display:'flex',color:'gray'}:{display:'flex',color:'white'}}>{!(x1.suppressed == undefined || x1.suppressed === null)?<button className="close-panel"><SettingsBackupRestoreIcon onClick={()=>removeondele(reversedIndex)} /></button>:<button className="close-panel" onClick={() => remove(reversedIndex)}>×</button>}<h2 style={{marginTop:'-5px',flex:1}}></h2><label style={{flex:9}} htmlFor="colorPicker"  >{x1.widget?x1.widget:`Change ${x1.element || x1.selector} ${styled(x1)}:`}</label>
+        return(<>{styled(x1)==='grid-template-columns'||styled(x1)==='filter'||styled(x1).includes('transition')||styled(x1)==='box-shadow'?'':<div style={!(x1.suppressed == undefined || x1.suppressed === null)?{flexDirection:'column',color:'gray'}:{flexDirection:'column',color:'white'}}><div style={{display:"flex",alignItems: "center"}}><CodeIcon style={{ color: "#569CD6", marginRight: 6 }} /><p style={!(x1.suppressed == undefined || x1.suppressed === null)?{flexDirection:'column',color:'gray'}:{color:"#4F46E5",}}><div
+        style={{
+          fontFamily: "'JetBrains Mono', 'Fira Code', 'Consolas', monospace",
+          fontSize: "13px",
+          lineHeight: "1.7",
+          background: "#1E1E1E",
+          color: "#D4D4D4",
+          padding: "8px 12px",
+          borderRadius: "6px",
+          border: "1px solid #2D2D2D",
+          margin: "0 8px",
+          whiteSpace: "pre-wrap",
+          boxShadow: "0 2px 8px rgba(0,0,0,.2)",
+          opacity: !(x1.suppressed == undefined || x1.suppressed === null) ? 0.6 : 1
+        }}
+      >
+        {x1.style
+          .split(";")
+          .filter(Boolean)
+          .map((rule, i) => {
+            const [property, value] = rule.split(":");
+            return (
+              <div key={i}>
+              <span
+  style={{
+    color: "#9CDCFE",      // CSS property
+    fontWeight: 600
+  }}
+>
+  {property.trim()}
+</span>
+
+<span style={{ color: "#D4D4D4" }}>
+  :
+</span>
+
+<span
+  style={{
+    color: "#CE9178",      // CSS value
+    fontWeight: 500
+  }}
+>
+  {value?.trim()}
+</span>
+
+<span style={{ color: "#808080" }}>
+  ;
+</span>
+              </div>
+            );
+          })}
+      </div></p><CodeOffIcon  style={{ color: "#808080", marginLeft: 6 }}/></div> <div style={!(x1.suppressed == undefined || x1.suppressed === null)?{display:'flex',color:'gray'}:{display:'flex',color:'white'}}>{!(x1.suppressed == undefined || x1.suppressed === null)?<button className="close-panel"><SettingsBackupRestoreIcon onClick={()=>removeondele(reversedIndex)} /></button>:<button className="close-panel"   onClick={() => remove(reversedIndex)}>×</button>}<h2 style={{marginTop:'-5px',flex:1}}></h2><label style={{flex:9}} htmlFor="colorPicker"  >{x1.widget?x1.widget:`Change ${x1.element || x1.selector} ${styled(x1)}:`}</label>
         
         {hasColorWord(styled(x1)) ? (
    // Show color input
