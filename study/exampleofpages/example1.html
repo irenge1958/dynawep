@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unordered Page with Hidden Pitfalls</title>
+
+  <style>
+      body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+  
+    .box {
+      background: #ccc;
+      color: #444;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 20px;
+      height: 200px;
+      font-size: 14px;
+    }
+
+    .img-small { width: 320px; }
+    .img-medium { width: 380px; }
+    .img-large { width: 420px; }
+
+    .progr {
+      background: #eee;
+      padding: 10px;
+      text-align: center;
+      margin: 30px;
+      width: 95%    }
+
+    .button {
+      background: gray;
+      color: white;
+      padding: 10px 16px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav {
+      margin: 40px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <img src="boat.jpg" class="box img-small"/>
+
+
+  <div class="progr" >Home | Products | Contact</div>
+
+
+  <div class="section">
+    <button class="button">Buy Now</button>
+  </div>
+
+  <div class="section">
+    <p style="font-size:14px;">
+      This product offers excellent quality and durability for everyday use.
+    </p>
+  </div>
+<!-- this is nav -->
+  <div class="nav">
+    <h1 style="font-size:22px;">Amazing Product</h1>
+    <p style="font-size:18px;">$49.99</p>
+  </div>
+
+  <img src="car.jfif" class="box img-small" style="display:block; margin:auto;">
+
+  <div style="display:flex; gap:10px;">
+    <img src="boat.jpg" class="box img-small">
+    <img src="bike.jpg" class="box img-small">
+    <img src="images (4).jfif" class="box img-small">
+  </div>
+  
+
+</body>
+</html>

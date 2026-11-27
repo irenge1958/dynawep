@@ -1,5 +1,5 @@
 import express from 'express';
-import geminiService from './deepseekServices.js'; // GeminiService ESM
+import DeepSeekService from './deepseekServices.js'; 
 
 const router = express.Router();
 
@@ -11,7 +11,7 @@ router.post('/process-command', async (req, res) => {
 
     console.log('🎯 Commande reçue:', command);
 
-    const result = await deepseekServices.parseNLCommand(command);
+    const result = await DeepSeekService.parseNLCommand(command);
     console.log('🔹 Operations:', result.operations);
 
     res.json({
