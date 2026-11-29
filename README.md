@@ -1,9 +1,6 @@
 # Dynaweps
 
-Dynamically generated widgets for webpage editing with natural language
-and direct element selection. Code for the paper "Dynaweps: Dynamically
-Generated Widgets for Webpage Editing with NLP and Element Selection"
-(Journal on Interactive Systems, 2026).
+Code for the paper "Dynaweps: Dynamically Generated Widgets for Webpage Editing with NLP and Element Selection" (submitted to the Journal on Interactive Systems).
 
 Demo video: https://www.youtube.com/watch?v=UP8AqhmQzcE&t=75s
 
