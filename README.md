@@ -34,10 +34,6 @@ If you change the frontend code, go to the client folder and run
 [MIT]
 
 ## Citation
-If you use this code or data, please cite the archived release:
-
-Bahizire, I., Zheng, Q., and Li, Z. (2026). Dynaweps (v1.0-jis-submission)
-[Software and data]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
 
 Accompanying paper (submitted to the Journal on Interactive Systems):
 
