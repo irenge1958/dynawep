@@ -1,0 +1,10 @@
+participant,preferred_system,justification,disadvantages_of_dynaweps
+P1,Dynaweps,Can directly click and modify components; very simple interaction,Cannot support interaction between components; limited multi-element coordination
+P2,Both equally,Can support real-time precise clicking adjustments; Replit can support global multi-instruction modification,Global multi-instruction is difficult
+P3,Dynaweps,Individual control over each element; precise adjustments,Cannot set multiple attributes at once
+P4,Replit,Supports conversational prompts; can handle multiple different modifications at once,Precise control but not beginner-friendly; misinterprets instructions sometimes
+P5,Dynaweps,Fine-grained precision control,Less intelligent compared to Replit
+P6,Dynaweps,Easy element selection; allows targeted adjustments; multi-region editing,Requires multiple inputs; no single-step multi-attribute editing like Replit
+P7,Dynaweps,"After setup, allows flexible adjustments; supports component-based editing",Initial setup complex; starting from scratch is difficult
+P8,Dynaweps,Accurate element location; easy to use; user-friendly,Does not support Chinese input
+P9,Dynaweps,Fine-grained adjustments aligned with user intent,Not very intelligent; limited reasoning ability
